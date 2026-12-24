@@ -84,3 +84,9 @@ All numbers in the final text, **Table 1**, and **visual abstract** trace to the
 - **Live galley files (395/396) were not on disk** and the live download URLs returned 404 at finalization time;
   this package was therefore rebuilt from the verified source pack + captured live HTML, not patched from the
   original galley binaries.
+
+## Provenance of 7,467 and 6,305 (checked 25 Dec 2026)
+
+- From the committed `pairwise70_benchmark_grma/analysis_results.csv`: 7,467 rows, 398 distinct review IDs, 6,305 rows with |mu_re| >= 0.10. `summary.json` records 590 crossing below 0.10 and `n_files_scanned` 501 (458 with valid binary analyses).
+- These come from gwam's own loader (`scripts/run_pairwise70_benchmark.py`: pyreadr, binary event counts only, analyses keyed by group, number, name and subgroup). It is not the metaaudit / cochrane-modern-re loader, and 6,305 here is not the same quantity as the 6,305 in those papers (that count was found wrong in the Cochrane rerun of 25 Dec 2026). The match is a coincidence of numbers, not shared code.
+- [CHECK] Not rerun: the Pairwise70 data directory and the CT.gov covariate file are not in this repository. Whether the 501-file input has the loader faults described in the loader-fault paper is not tested. Treat the benchmark counts as unrerun until reproduced on the corrected data.
