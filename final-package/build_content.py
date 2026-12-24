@@ -52,8 +52,8 @@ ABSTRACT = [
     ("Results", "For escitalopram in depression (18 trials) λ was 0.096; the GWAM-adjusted log-odds-ratio was "
         "0.025 (95% SI −0.041 to 0.087; SI denotes a simulation interval, not a confidence interval) versus a "
         "published random-effects log-odds-ratio of 0.255 (OR 1.29). Across a benchmark of 7,467 meta-analyses from "
-        "398 Cochrane reviews the median λ was 0.871, and 7.9% of meta-analyses with a random-effects estimate "
-        "of magnitude at least 0.10 were attenuated below 0.10. For pregabalin (35 trials, log-risk-ratio) λ was "
+        "398 Cochrane reviews the median λ was 0.871, and 590 of the 6,305 meta-analyses with a random-effects estimate "
+        "of magnitude at least 0.10 (9.4%; 7.9% of all 7,467) were attenuated below 0.10. For pregabalin (35 trials, log-risk-ratio) λ was "
         "0.014, flagged as likely incomplete PMID linkage. In simulation (2,000 replications) bias was minimal at "
         "μ=0 but grew negative for μ>0 (−0.162 at μ=0.2) and raw coverage fell to 7.1%; the "
         "hierarchical extension restored near-nominal coverage."),
