@@ -42,7 +42,7 @@ reproduction already matches the stored artifact to 6 decimals on an independent
 | escitalopram 18 trials, λ 0.096 | raw CSV + JSON | ✅ |
 | benchmark 7,467 MAs from 398 Cochrane reviews | manuscript §Pairwise70 | ✅ |
 | median λ 0.871 | manuscript (Fig 7 / Results) | ✅ |
-| 7.9% of |RE|≥0.10 attenuated below 0.10 (590/7467) | manuscript Results | ✅ |
+| 590 of 6,305 with |RE|≥0.10 (9.4%) attenuated below 0.10; 590 of all 7,467 = 7.9% (label corrected 24 Dec 2026; earlier wording attached 7.9% to the 6,305 group) | manuscript Results | ✅ |
 | pregabalin 35 trials, λ 0.014 (104/7421) | manuscript App. 2 | ✅ |
 | pregabalin GWAM 0.013, SI −0.029 to 0.058; log-RR 0.916, RR 2.50 | manuscript App. 2 | ✅ |
 | simulation 2,000 reps; bias −0.162 at μ=0.2; raw coverage 7.1% | manuscript Table 2 | ✅ |
